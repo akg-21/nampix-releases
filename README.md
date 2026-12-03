@@ -51,15 +51,6 @@ nampix version
 
 On ARM, use `nampix-linux-arm64` instead.
 
-## Upgrading from Devbay
-
-Nampix was called Devbay before. Install `nampix` as above, then delete the
-old `devbay.exe` (and its folder `%LOCALAPPDATA%\devbay` if it only held
-the program) or `/usr/local/bin/devbay`. Do not delete
-`%LOCALAPPDATA%\devbay\stack` if it is there: that is your installed web
-stack, and Nampix keeps using it. The first `nampix` run moves your settings
-over, and your projects, databases and certificates keep working.
-
 ## Quick start
 
 ```sh
