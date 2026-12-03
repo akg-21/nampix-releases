@@ -34,6 +34,19 @@ Get the latest version from the **[Releases](https://github.com/akg-21/nampix-re
 
 ## Install
 
+### Windows with Scoop
+
+With [Scoop](https://scoop.sh) installed:
+
+```powershell
+scoop bucket add nampix https://github.com/akg-21/nampix-releases
+scoop install nampix
+```
+
+Scoop checks the download's SHA-256, puts `nampix` on your PATH, adds a
+Nampix shortcut to the Start menu, and doesn't trigger the "Windows protected
+your PC" prompt. Update with `scoop update nampix`.
+
 ### Windows (PowerShell)
 
 ```powershell
@@ -162,9 +175,23 @@ reloaded; if the test fails, the old files are put back.
 
 ## Updating
 
-Run the download again to replace the program with the latest release. Your
-settings, projects, databases and installed servers are kept. On Windows,
-close the desktop app first.
+From version 0.15.0 on:
+
+```sh
+nampix update            # download, verify and install the newest release
+nampix update --check    # only say whether there is one
+```
+
+It checks the new file against `SHA256SUMS.txt` and makes sure it runs
+before replacing anything, so a failed update leaves the old version in
+place. Your settings, projects, databases and installed servers are kept.
+On Windows the desktop app can stay open; it also shows when a new version
+is out and has an **Update now** button. On Linux, if nampix is in
+`/usr/local/bin`, run `sudo nampix update`. Scoop installs update with
+`scoop update nampix`.
+
+Older versions, or by hand: run the download again over the old file (on
+Windows, close the desktop app first).
 
 ```powershell
 # Windows (PowerShell)
