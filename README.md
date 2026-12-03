@@ -35,6 +35,17 @@ Invoke-WebRequest https://github.com/akg-21/nampix-releases/releases/latest/down
 [Environment]::SetEnvironmentVariable("Path", [Environment]::GetEnvironmentVariable("Path", "User") + ";$env:LOCALAPPDATA\nampix", "User")
 ```
 
+### Windows (Command Prompt)
+
+```bat
+if not exist "%LOCALAPPDATA%\nampix" mkdir "%LOCALAPPDATA%\nampix"
+curl -fL -o "%LOCALAPPDATA%\nampix\nampix.exe" https://github.com/akg-21/nampix-releases/releases/latest/download/nampix-windows-amd64.exe
+powershell -NoProfile -Command "[Environment]::SetEnvironmentVariable('Path', [Environment]::GetEnvironmentVariable('Path', 'User') + ';' + $env:LOCALAPPDATA + '\nampix', 'User')"
+```
+
+The last line adds the folder to your PATH. It calls PowerShell because cmd's
+own `setx` can cut a long PATH short.
+
 Open a new terminal (Command Prompt, PowerShell or Windows Terminal) and run
 `nampix version`.
 
