@@ -1,5 +1,5 @@
 {
-    "version": "0.14.0",
+    "version": "0.15.0",
     "description": "Local web development environment and live server manager (Apache/nginx, PHP, MariaDB), a modern XAMPP replacement.",
     "homepage": "https://github.com/akg-21/nampix-releases",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/akg-21/nampix-releases/releases/download/v0.14.0/nampix-windows-amd64.exe#/nampix.exe",
-            "hash": "b3b630e0da12fcc25411265a811ba50858773b67961eb57eeac61b161ab92a2a"
+            "url": "https://github.com/akg-21/nampix-releases/releases/download/v0.15.0/nampix-windows-amd64.exe#/nampix.exe",
+            "hash": "a7eb218d4844f38dceae4622ec7a928414c986b7d026f56b533b0802939a3457"
         }
     },
     "bin": "nampix.exe",
